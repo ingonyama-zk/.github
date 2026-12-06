@@ -7,6 +7,14 @@
 </p>
 
 ---
+> [!NOTE]
+> **ICICLE is now part of MoonMath.**
+>
+> ICICLE and its associated repositories have transitioned from Ingonyama to [MoonMath](https://moonmath.ai/), where their development will continue.
+>
+> The resources and links below remain available for easy access to the ICICLE ecosystem.
+
+
 ## ICICLE  
 With its modular architecture, **ICICLE** serves as the engine behind zero-knowledge provers and other advanced cryptographic applications. It is the foundation of Ingonyama’s approach to scalable, hardware-agnostic cryptographic acceleration.
 
